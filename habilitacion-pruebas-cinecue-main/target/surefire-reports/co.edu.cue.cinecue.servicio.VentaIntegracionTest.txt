@@ -1,0 +1,25 @@
+-------------------------------------------------------------------------------
+Test set: co.edu.cue.cinecue.servicio.VentaIntegracionTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 22.01 s <<< FAILURE! -- in co.edu.cue.cinecue.servicio.VentaIntegracionTest
+co.edu.cue.cinecue.servicio.VentaIntegracionTest.venderUnaFuncionDevuelveLaVentaGuardada -- Time elapsed: 1.827 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: 36000.0
+ but was: 36000L
+	at co.edu.cue.cinecue.servicio.VentaIntegracionTest.venderUnaFuncionDevuelveLaVentaGuardada(VentaIntegracionTest.java:49)
+
+co.edu.cue.cinecue.servicio.VentaIntegracionTest.venderTodasLasSillasDisponiblesDejaLaFuncionSinSillas -- Time elapsed: 0.046 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: 150000.0
+ but was: 125000L
+	at co.edu.cue.cinecue.servicio.VentaIntegracionTest.venderTodasLasSillasDisponiblesDejaLaFuncionSinSillas(VentaIntegracionTest.java:75)
+
+co.edu.cue.cinecue.servicio.VentaIntegracionTest.venderElMiercolesAplicaDescuento -- Time elapsed: 0.054 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: 25600.0
+ but was: 25600L
+	at co.edu.cue.cinecue.servicio.VentaIntegracionTest.venderElMiercolesAplicaDescuento(VentaIntegracionTest.java:68)
+
